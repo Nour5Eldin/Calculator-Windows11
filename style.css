@@ -1,0 +1,118 @@
+/* ======== VARIABLES ======== */
+:root{
+    --ff: "Segoe UI", system-ui, sans-serif;
+}
+
+
+/* ======== RESET ======== */
+* {
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    text-decoration: none;
+}
+
+body {
+    font-family: var(--ff);
+    line-height: 1.5;
+    -webkit-font-smoothing: antialiased;
+    text-rendering: optimizeLegibility;
+    height: 100vh;
+    background: white;
+}
+
+p {
+    max-width: 75ch;
+    text-wrap: pretty;
+}
+
+.sr-only {
+    clip: rect(0 0 0 0);
+    -webkit-clip-path: inset(50%);
+    clip-path: inset(50%);
+    height: 1px;
+    overflow: hidden;
+    position: absolute;
+    white-space: nowrap;
+    width: 1px;
+}
+
+
+
+/* ======== CSS ======== */
+
+
+
+main{
+    width: 100%;
+    height: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+
+/*======== CALCULATOR ======== */
+
+#calculator{
+    font-family: var(--ff);
+    width: 320px;
+    background: #f8f8f8;
+    padding: 4px;
+    padding-top: 16px;
+    border-radius: 9px;
+    box-shadow: 0 0 25px #fff2;
+}
+#calculatorButtons{
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    grid-auto-rows: 50px;
+    gap: 2px;
+    margin-top: 16px;
+}
+#calculatorButtons button{
+    font-family: var(--ff);
+    border: none;
+    border-radius: 5px;
+    color: #323232;
+    background: #ffffff;
+    font-size: 20px;
+}
+#calculatorButtons :is(button:hover, .calculator-number){
+    background: #e7e7e7;
+}
+#calculatorButtons .calculator-number:hover{
+    background: #ffffff;
+}
+#calculatorButtons .calculator-equal{
+    color: #e7e7e7;
+    background: #004ec2;
+}
+#calculatorButtons .calculator-equal:hover{
+    background: #004ec2;
+}
+
+/* ======== INPUT NUMBER ======== */
+#calculator input{
+    font-family: var(--ff);
+    border: none;
+    background: transparent;
+    color: #323232;
+    text-align: right;
+    width: 300px;
+    transform: translateX(5px);
+    font-size: 50px;
+    font-weight: 600;
+
+    text-overflow: ellipsis;
+    overflow: hidden;
+}
+
+/* ======== CALCUL ======== */
+#calculatorCalculScreen{
+    font-size: 14px;
+    color: #a1a1a1;
+    text-align: right;
+    padding-inline: 10px;
+    overflow-x: hidden;
+}
